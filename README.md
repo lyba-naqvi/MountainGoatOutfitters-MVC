@@ -27,6 +27,26 @@ The application includes pages for viewing store information, items, employees, 
 - Bootstrap
 - JavaScript
 
+## Application Screenshots
+
+### Home Page
+![Home Page](screenshots/home.png)
+
+### Items List
+![Items List](screenshots/items-list.png)
+
+### Employee List
+![Employee List](screenshots/employee-list.png)
+
+### Employee Edit
+![Employee Edit](screenshots/employee-edit.png)
+
+### Employee Delete
+![Employee Delete](screenshots/employee-delete.png)
+
+### Sales Report
+![Sales Report](screenshots/sales-report.png)
+
 ## Running the Project Locally
 
 ### Requirements
