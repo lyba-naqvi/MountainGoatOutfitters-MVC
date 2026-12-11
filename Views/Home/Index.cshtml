@@ -1,0 +1,23 @@
+﻿@{
+    ViewData["Title"] = "Welcome";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome to MountainGoat Outfitters</h1>
+    <p class="lead">Use the links below to manage your data.</p>
+
+    <div class="list-group mt-4">
+        <a asp-controller="Item" asp-action="List" class="list-group-item list-group-item-action">
+            View Items
+        </a>
+
+        <a asp-controller="Employee" asp-action="List" class="list-group-item list-group-item-action">
+            View Employees
+        </a>
+
+		<a class="list-group-item list-group-item-action" asp-controller="SaleItem" asp-action="List">View Sales Report</a>
+
+    </div>
+
+</div>
+
